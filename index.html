@@ -68,7 +68,8 @@
   nav ul a{position:relative}
   nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;background:var(--laranja);transform:scaleX(0);transform-origin:left;transition:transform .2s}
   nav ul a:hover::after{transform:scaleX(1)}
-  .eq{display:inline-flex;align-items:flex-end;gap:2px;height:14px}
+  .eq{display:inline-flex;align-items:flex-end;gap:2px;height:14px;padding:6px 4px;margin:-6px -4px;box-sizing:content-box;cursor:pointer}
+  .eq:hover i,.eq:focus-visible i{animation-duration:.3s}
   .eq i{width:4px;animation:pula .9s ease-in-out infinite alternate}
   .eq i:nth-child(1){background:#d81c18}
   .eq i:nth-child(2){animation-delay:-.3s;background:#e8521e}
@@ -224,7 +225,7 @@
 <body>
 
 <nav>
-  <a class="logo" href="#play">gato gateia <i class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></i></a>
+  <span class="logo"><a href="#play">gato gateia</a> <a class="eq" href="https://open.spotify.com/intl-pt/artist/0epOFNiUfyON9EYx7Tpr6V" target="_blank" rel="noopener" title="✶" aria-label="surpresa: abre no Spotify"><i></i><i></i><i></i><i></i><i></i></a></span>
   <ul>
     <li><a href="#side-a">trabalhos</a></li>
     <li><a href="#side-b">sobre</a></li>

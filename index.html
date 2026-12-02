@@ -70,6 +70,11 @@
   nav ul a:hover::after{transform:scaleX(1)}
   .eq{display:inline-flex;align-items:flex-end;gap:2px;height:14px;padding:6px 4px;margin:-6px -4px;box-sizing:content-box;cursor:pointer}
   .eq:hover i,.eq:focus-visible i{animation-duration:.3s}
+  .eq{position:relative}
+  .eq::after{content:attr(data-dica);position:absolute;left:50%;top:calc(100% + 10px);transform:translateX(-50%) rotate(-3deg);background:var(--laranja);color:var(--preto);font-size:.78rem;font-weight:800;white-space:nowrap;padding:.25em .55em;box-shadow:2px 3px 0 var(--preto);opacity:0;pointer-events:none;transition:opacity .15s}
+  .eq:hover::after,.eq:focus-visible::after,.eq.mostra::after{opacity:1}
+  .rpm{text-decoration:none}
+  .rpm:hover,.rpm:focus-visible{color:var(--laranja)}
   .eq i{width:4px;animation:pula .9s ease-in-out infinite alternate}
   .eq i:nth-child(1){background:#d81c18}
   .eq i:nth-child(2){animation-delay:-.3s;background:#e8521e}
@@ -225,7 +230,7 @@
 <body>
 
 <nav>
-  <span class="logo"><a href="#play">gato gateia</a> <a class="eq" href="https://open.spotify.com/intl-pt/artist/0epOFNiUfyON9EYx7Tpr6V" target="_blank" rel="noopener" title="✶" aria-label="surpresa: abre no Spotify"><i></i><i></i><i></i><i></i><i></i></a></span>
+  <span class="logo"><a href="#play">gato gateia</a> <a class="eq" href="https://open.spotify.com/intl-pt/artist/0epOFNiUfyON9EYx7Tpr6V" target="_blank" rel="noopener" title="referência a the strokes ✶" data-dica="referência a the strokes ✶" aria-label="easter egg: referência a the strokes, abre no Spotify"><i></i><i></i><i></i><i></i><i></i></a></span>
   <ul>
     <li><a href="#side-a">trabalhos</a></li>
     <li><a href="#side-b">sobre</a></li>
@@ -236,7 +241,7 @@
 <!-- ================= CAPA ================= -->
 <header class="capa" id="play">
   <div class="faixas">
-    <p style="margin-top:0">side A · 33 rpm</p>
+    <p style="margin-top:0"><a class="rpm" href="/33rpm/">side A · 33 rpm</a></p>
   </div>
 
   <div class="palavra gato" aria-hidden="true">gato</div>
@@ -356,5 +361,6 @@
   addEventListener("popstate",function(){var p=location.pathname.slice(1)||"play";if(lados.indexOf(p)>-1)vai(p,true)});
 })();
 </script>
+<script>document.querySelector(".eq")?.addEventListener("click",function(){var e=this;e.classList.add("mostra");setTimeout(function(){e.classList.remove("mostra")},2500)})</script>
 </body>
 </html>

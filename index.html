@@ -71,8 +71,10 @@
   .eq{display:inline-flex;align-items:flex-end;gap:2px;height:14px;padding:6px 4px;margin:-6px -4px;box-sizing:content-box;cursor:pointer}
   .eq:hover i,.eq:focus-visible i{animation-duration:.3s}
   .eq{position:relative}
-  .eq::after{content:attr(data-dica);position:absolute;left:50%;top:calc(100% + 10px);transform:translateX(-50%) rotate(-3deg);background:var(--laranja);color:var(--preto);font-size:.78rem;font-weight:800;white-space:nowrap;padding:.25em .55em;box-shadow:2px 3px 0 var(--preto);opacity:0;pointer-events:none;transition:opacity .15s}
-  .eq:hover::after,.eq:focus-visible::after,.eq.mostra::after{opacity:1}
+  .rpm{position:relative}
+  .eq::after,.rpm::after,.furo::after{content:attr(data-dica);position:absolute;left:50%;top:calc(100% + 10px);transform:translateX(-50%) rotate(-3deg);background:var(--laranja);color:var(--preto);font-size:.78rem;font-weight:800;white-space:nowrap;padding:.25em .55em;box-shadow:2px 3px 0 var(--preto);opacity:0;pointer-events:none;transition:opacity .15s}
+  .eq:hover::after,.eq:focus-visible::after,.eq.mostra::after,.rpm:hover::after,.rpm:focus-visible::after,.furo:hover::after,.furo:focus-visible::after{opacity:1}
+  .rpm::after{left:0;transform:rotate(-3deg)}
   .rpm{text-decoration:none}
   .rpm:hover,.rpm:focus-visible{color:var(--laranja)}
   .eq i{width:4px;animation:pula .9s ease-in-out infinite alternate}
@@ -230,20 +232,12 @@
   .furo{position:absolute;left:50%;top:50%;width:44px;height:44px;transform:translate(-50%,-50%);border-radius:50%;border:0;padding:0;background:transparent;cursor:pointer;z-index:3}
   .furo:hover,.furo:focus-visible{background:radial-gradient(circle,var(--laranja) 0 24%,transparent 27%);outline:none}
   .furo:focus-visible{box-shadow:0 0 0 3px var(--laranja)}
-  #freak{border:2px solid var(--preto);padding:0;margin:auto;max-width:min(560px,92vw);width:100%;background:var(--papel);color:var(--preto);box-shadow:6px 8px 0 var(--preto)}
-  #freak::backdrop{background:rgba(12,12,12,.72)}
-  .freak-topo{background:var(--preto);color:var(--papel);display:flex;justify-content:space-between;align-items:center;padding:.2rem .4rem .2rem 1rem;font-weight:800}
-  .freak-topo button{background:none;border:0;color:inherit;font:inherit;font-size:1.5rem;line-height:1;cursor:pointer;min-width:44px;min-height:44px}
-  .freak-corpo{padding:1.2rem 1.2rem 1.4rem}
-  .freak-corpo h2{font-weight:800;letter-spacing:-.05em;font-size:clamp(2.2rem,8vw,3.6rem);line-height:.9;color:var(--laranja);text-transform:lowercase}
-  .freak-corpo p{margin:.8rem 0 1.1rem;font-size:1.05rem}
-  .freak-corpo iframe{display:block;width:100%;height:352px;border:0;border-radius:12px}
 </style>
 </head>
 <body>
 
 <nav>
-  <span class="logo"><a href="#play">gato gateia</a> <a class="eq" href="https://open.spotify.com/intl-pt/artist/0epOFNiUfyON9EYx7Tpr6V" target="_blank" rel="noopener" title="referência a the strokes ✶" data-dica="referência a the strokes ✶" aria-label="easter egg: referência a the strokes, abre no Spotify"><i></i><i></i><i></i><i></i><i></i></a></span>
+  <span class="logo"><a href="#play">gato gateia</a> <a class="eq" href="/the-strokes/" title="referência a the strokes ✶" data-dica="referência a the strokes ✶" aria-label="easter egg: referência a the strokes, abre no Spotify"><i></i><i></i><i></i><i></i><i></i></a></span>
   <ul>
     <li><a href="#side-a">trabalhos</a></li>
     <li><a href="#side-b">sobre</a></li>
@@ -254,14 +248,14 @@
 <!-- ================= CAPA ================= -->
 <header class="capa" id="play">
   <div class="faixas">
-    <p style="margin-top:0"><a class="rpm" href="/33rpm/">side A · 33 rpm</a></p>
+    <p style="margin-top:0"><a class="rpm" href="/33rpm/" data-dica="referência ao meu disco ✶">side A · 33 rpm</a></p>
   </div>
 
   <div class="palavra gato" aria-hidden="true">gato</div>
 
   <div class="meio">
     <div class="disco" aria-hidden="true"></div>
-    <button class="furo" type="button" id="furo" aria-label="segredo no meio do disco" title="✶"></button>
+    <a class="furo" href="/freakquencies/" data-dica="referência a the dare ✶" aria-label="easter egg: referência às freakquencies do The Dare"></a>
     <span class="carimbo">muito, mas muito barulho</span>
   </div>
 
@@ -376,19 +370,5 @@
 })();
 </script>
 <script>document.querySelector(".eq")?.addEventListener("click",function(){var e=this;e.classList.add("mostra");setTimeout(function(){e.classList.remove("mostra")},2500)})</script>
-<dialog id="freak" aria-labelledby="freak-titulo">
-  <div class="freak-topo"><span>gato gateia ✶ easter egg</span><button type="button" id="freak-fecha" aria-label="fechar">×</button></div>
-  <div class="freak-corpo">
-    <h2 id="freak-titulo">freakquencies</h2>
-    <p>achou o furinho! isso aqui é uma referência à estética das <b>freakquencies</b>, as festas que o <b>The Dare</b> propõe ✶</p>
-    <iframe data-src="https://open.spotify.com/embed/album/2D89AVMQByhOVAsqYtIUKD?utm_source=generator&amp;theme=0" title="álbum no Spotify" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-  </div>
-</dialog>
-<script>
-(function(){var d=document.getElementById("freak"),f=document.getElementById("furo");if(!d||!f)return;
-f.addEventListener("click",function(){var i=d.querySelector("iframe");if(!i.src)i.src=i.dataset.src;d.showModal()});
-document.getElementById("freak-fecha").addEventListener("click",function(){d.close()});
-d.addEventListener("click",function(e){if(e.target===d)d.close()});})();
-</script>
 </body>
 </html>

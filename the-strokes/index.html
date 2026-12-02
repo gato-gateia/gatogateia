@@ -38,10 +38,15 @@
   .btn:focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
   @media (prefers-reduced-motion:reduce){.disco,.corre div{animation:none}}
   @media (max-width:820px){main{grid-template-columns:1fr}.vitrola{max-width:300px}}
-  /* vinil nas cores da referência */
-  .disco{background:repeating-radial-gradient(circle,#0d2f33 0 3px,#1b4a4e 3px 4px,#0d2f33 4px 6px);box-shadow:0 0 0 3px #0d2f33}
-  .disco::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 30deg,transparent 0 10%,rgba(134,212,214,.25) 14%,transparent 18% 58%,rgba(134,212,214,.18) 62%,transparent 66%)}
-  .selo{background:radial-gradient(circle,transparent 0 33%,#86d4d6 33% 35%,transparent 35% 62%,#0d2f33 62% 64%,transparent 64% 86%,#86d4d6 86% 88%,transparent 88%),#f28c28;z-index:1}
+  /* miolo do disco: referência */
+  .selo{z-index:1;background:
+    radial-gradient(circle at 50% 50%,transparent 0 30%,#0d2f33 30% 32%,transparent 32%),
+    radial-gradient(circle at 50% 50%,transparent 0 46%,#86d4d6 46% 48%,transparent 48%),
+    radial-gradient(circle at 50% 50%,transparent 0 70%,#0d2f33 70% 72.5%,transparent 72.5%),
+    radial-gradient(circle at 50% 50%,transparent 0 88%,#86d4d6 88% 90%,transparent 90%),
+    conic-gradient(from 0deg,transparent 0 6%,rgba(13,47,51,.55) 6% 7%,transparent 7% 31%,rgba(13,47,51,.55) 31% 32%,transparent 32% 56%,rgba(13,47,51,.55) 56% 57%,transparent 57% 81%,rgba(13,47,51,.55) 81% 82%,transparent 82%),
+    radial-gradient(circle at 35% 30%,#ffb04f,#f28c28 55%,#d9701a)}
+  h1{white-space:nowrap;font-size:clamp(2.6rem,6.4vw,5.6rem)}
 </style>
 </head>
 <body>
@@ -52,7 +57,7 @@
     <span class="etiqueta">the strokes ✶</span>
   </div>
   <div class="texto">
-    <h1>the<br><span>strokes</span></h1>
+    <h1>the <span>strokes</span></h1>
     <p>existem bandas que a gente escuta e bandas que acabam fazendo parte da nossa personalidade. <b>the strokes</b>, pra mim, é a segunda opção.</p>
     <p>entre tantos discos, textos e referências, não poderia deixar de reservar um pedacinho deste site para eles.</p>
     <p>escuta comigo?</p>

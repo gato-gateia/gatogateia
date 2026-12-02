@@ -80,7 +80,7 @@
   /* ---------- capa ---------- */
   .capa{
     position:relative;overflow:hidden;background:#fff;
-    min-height:calc(100vh - 50px);padding:clamp(16px,2.4vw,32px);
+    padding:clamp(16px,2.4vw,32px);
     display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr auto;
   }
   .faixas{font-size:.85rem;line-height:1.25;z-index:3;position:relative}
@@ -88,14 +88,14 @@
   .faixas td{padding:0 2.2rem 0 0;white-space:nowrap}
   .faixas p{margin-top:.9rem;max-width:22ch}
   .palavra{
-    font-weight:800;letter-spacing:-.065em;line-height:.78;font-size:clamp(7rem,25vw,24rem);
+    font-weight:800;letter-spacing:-.065em;line-height:.78;font-size:clamp(7rem,22vw,21rem);
     position:relative;z-index:3;white-space:nowrap;
   }
   .gato{grid-column:2;grid-row:1;justify-self:end;margin-right:-.1em;margin-top:-.04em}
-  .gateia{grid-column:1 / 3;grid-row:3;margin-left:-.06em;margin-top:.15em;padding-bottom:.2em}
-  .meio{grid-column:1 / 3;grid-row:2;position:relative;display:grid;place-items:center;min-height:min(46vw,460px)}
+  .gateia{grid-column:1 / 3;grid-row:3;margin-left:-.06em;margin-top:.05em;padding-bottom:.15em}
+  .meio{grid-column:1 / 3;grid-row:2;position:relative;display:grid;place-items:center;min-height:min(33vw,350px)}
   .disco{
-    width:min(40vw,420px);aspect-ratio:1;border-radius:50%;position:relative;z-index:2;
+    width:min(30vw,320px);aspect-ratio:1;border-radius:50%;position:relative;z-index:2;
     background:radial-gradient(circle,#fff 0 3.2%,transparent 3.6%),
       repeating-radial-gradient(circle,#0c0c0c 0 3px,#151515 3px 4.5px);
     animation:gira 8s linear infinite;
@@ -191,7 +191,7 @@
     .capa{grid-template-columns:1fr;min-height:auto}
     .faixas{grid-column:1;grid-row:1;margin-bottom:1.5rem}
     .gato{grid-column:1;grid-row:2}
-    .meio{grid-column:1;grid-row:3;min-height:68vw}
+    .meio{grid-column:1;grid-row:3;min-height:60vw}
     .gateia{grid-column:1;grid-row:4}
     .palavra{font-size:31vw}
     .disco{width:58vw}

@@ -124,7 +124,8 @@
   @keyframes anda{to{transform:translateX(-50%)}}
 
   /* ---------- cabeçalho de seção estilo cartaz ---------- */
-  .cartaz-topo{display:flex;justify-content:space-between;gap:1rem;font-size:1.05rem}
+  .cartaz-topo{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:1rem;font-size:1.05rem}
+  .cartaz-topo span:last-child{text-align:right}
   .titulo{font-weight:800;letter-spacing:-.06em;line-height:.85;font-size:clamp(4.2rem,15vw,13rem);margin:.4em 0 .2em -.05em}
 
   /* ---------- trabalhos: cartaz laranja ---------- */
@@ -167,6 +168,11 @@
   .folha-contato .foto{aspect-ratio:3/4}
   .folha-contato .foto:nth-child(3n){background:radial-gradient(rgba(0,0,0,.45) 30%,transparent 32%) 0 0/5px 5px,linear-gradient(200deg,#e8e8e8,#555)}
   .folha-contato .foto:nth-child(4n+1){background:radial-gradient(rgba(0,0,0,.35) 30%,transparent 32%) 0 0/5px 5px,linear-gradient(120deg,#c8c8c8,#888)}
+  .folha-contato .foto img{filter:grayscale(1) contrast(1.15)}
+  .folha-contato .foto img.duro{filter:grayscale(1) contrast(1.9) brightness(1.05)}
+  .folha-contato .foto img.negativo{filter:grayscale(1) invert(1) contrast(1.2)}
+  .folha-contato.colagem{display:block;padding:.9rem .9rem 2.4rem}
+  .folha-contato.colagem img{display:block;width:100%;height:auto;filter:none}
   .folha-contato .fita:nth-of-type(1){top:-14px;left:18px;transform:rotate(-8deg)}
   .folha-contato .fita:nth-of-type(2){top:-12px;right:18px;transform:rotate(6deg)}
   .texto{font-weight:500;font-size:1.15rem;line-height:1.45}
@@ -176,6 +182,9 @@
   .tags li{background:var(--preto);color:var(--papel);padding:.25em .65em}
   .tags li:nth-child(2){background:var(--laranja);color:var(--preto);transform:rotate(-2deg)}
   .tags li:nth-child(3){background:var(--rosa);color:var(--preto);transform:rotate(1.5deg)}
+  .tags li:nth-child(4){background:#fff;color:var(--preto);box-shadow:2px 3px 0 var(--preto);transform:rotate(-1deg)}
+  .tags li:nth-child(5){background:#e9b31f;color:var(--preto);transform:rotate(1.5deg)}
+  .texto .desafio{display:inline-block;max-width:40ch;background:var(--laranja);color:var(--preto);font-weight:800;padding:.35em .6em;box-shadow:2px 3px 0 var(--preto);transform:rotate(-1deg);margin-top:.4rem}
 
   /* ---------- contato: cartaz rosa ---------- */
   .contato{background:#fff;padding:clamp(16px,2.4vw,32px) clamp(16px,2.4vw,32px) 3rem;position:relative;overflow:hidden;min-height:80vh;display:flex;flex-direction:column}
@@ -225,7 +234,7 @@
 <!-- ================= CAPA ================= -->
 <header class="capa" id="capa">
   <div class="faixas">
-    <p style="margin-top:0">lado A · 33 rpm</p>
+    <p style="margin-top:0">side A · 33 rpm</p>
   </div>
 
   <div class="palavra gato" aria-hidden="true">gato</div>
@@ -240,7 +249,7 @@
 </header>
 
 <div class="corre" aria-hidden="true">
-  <div>resenhas ✶ coberturas ✶ reportagens ✶ muito barulho ✶ lado A ✶ resenhas ✶ coberturas ✶ reportagens ✶ muito barulho ✶ lado A ✶ resenhas ✶ coberturas ✶ reportagens ✶ muito barulho ✶ lado A ✶ resenhas ✶ coberturas ✶ reportagens ✶ muito barulho ✶ lado A ✶&nbsp;</div>
+  <div>reportagens ✶ coberturas ✶ críticas ✶ artigos ✶ reportagens ✶ coberturas ✶ críticas ✶ artigos ✶ reportagens ✶ coberturas ✶ críticas ✶ artigos ✶ reportagens ✶ coberturas ✶ críticas ✶ artigos ✶ reportagens ✶ coberturas ✶ críticas ✶ artigos ✶ reportagens ✶ coberturas ✶ críticas ✶ artigos ✶ &nbsp;</div>
 </div>
 
 <!-- ================= TRABALHOS ================= -->
@@ -248,7 +257,7 @@
      <img src="imagens/arquivo.jpg" alt="descrição"> -->
 <section id="trabalhos">
   <div class="laranja">
-    <div class="cartaz-topo"><span>gato gateia ✶</span><span>lado A</span></div>
+    <div class="cartaz-topo"><span>gato gateia</span><span aria-hidden="true">✶</span><span>side A</span></div>
     <h2 class="titulo">trabalhos</h2>
 
     <div class="grade">
@@ -314,37 +323,34 @@
   <!-- line-up: índice de todos os textos -->
   <div class="lineup">
     <p class="linha"><a href="https://rotaindie.com/e-impossivel-ignorar-politica-e-posicionamento-na-cena-independente/" target="_blank" rel="noopener">é&nbsp;impossível&nbsp;ignorar</a> <a href="https://rotaindie.com/the-strokes-revisita-o-passado-para-questionar-o-presente-em-lonely-in-the-future/" target="_blank" rel="noopener">lonely&nbsp;in&nbsp;the&nbsp;future</a> <a href="https://gatogateia.substack.com/p/finalmente-sinto-que-pertenco-ao" target="_blank" rel="noopener">finalmente&nbsp;sinto&nbsp;que&nbsp;pertenço</a> <a href="https://www.hercampus.com/school/casper-libero/from-madonna-to-sabrina-carpenter-the-women-taking-over-the-vmas/" target="_blank" rel="noopener">from&nbsp;madonna&nbsp;to&nbsp;sabrina&nbsp;carpenter</a> <a href="https://www.hercampus.com/school/casper-libero/from-twin-peaks-to-the-shards-television-still-cant-tell-a-story-without-killing-a-teenage-girl/" target="_blank" rel="noopener">from&nbsp;twin&nbsp;peaks&nbsp;to&nbsp;the&nbsp;shards</a> <a href="https://agenzia.inf.br/politica-ou-populismo-como-e-selecionado-o-filme-brasileiro-que-ira-concorrer-ao-oscar/" target="_blank" rel="noopener">política&nbsp;ou&nbsp;populismo</a> <a href="https://medium.com/@casperjos1a2026/em-nome-de-quem-como-a-bancada-evang%C3%A9lica-amea%C3%A7a-o-futuro-dos-povos-origin%C3%A1rios-4e2953763b99" target="_blank" rel="noopener">em&nbsp;nome&nbsp;de&nbsp;quem?</a></p>
-    <div class="rodape"><span>2026 / 33 rpm</span><a href="textos.html" class="todos-link">todos os textos, de a a z →</a></div>
+    <div class="rodape"><span>there is only dance music in times of war</span><a href="textos.html" class="todos-link">todos os textos, de a a z →</a></div>
   </div>
 </section>
 
 <!-- ================= SOBRE ================= -->
 <section id="sobre" class="branco">
-  <div class="cartaz-topo"><span>gato gateia ✶</span><span>lado B</span></div>
+  <div class="cartaz-topo"><span>gato gateia</span><span aria-hidden="true">✶</span><span>side B</span></div>
   <h2 class="titulo">sobre</h2>
 
   <div class="sobre-grade">
-    <!-- TROQUE: cada .foto pode virar <div class="foto"><img src="imagens/eu-01.jpg" alt="..."></div> -->
-    <div class="folha-contato" aria-label="fotos">
-      <span class="fita"></span><span class="fita"></span>
-      <div class="foto"></div><div class="foto"></div><div class="foto"></div><div class="foto"></div><div class="foto"></div>
-      <div class="foto"></div><div class="foto"></div><div class="foto"><span>sua foto</span></div><div class="foto"></div><div class="foto"></div>
-      <div class="foto"></div><div class="foto"></div><div class="foto"></div><div class="foto"></div><div class="foto"></div>
-      <div class="foto"></div><div class="foto"></div><div class="foto"></div><div class="foto"></div><div class="foto"></div>
+    <div class="folha-contato colagem">
+      <img src="eu-colagem.jpg" alt="Retrato de Letícia Toledo em colagem de recortes, de óculos redondos e franja" loading="lazy">
     </div>
 
     <div class="texto">
-      <p>Oi! Aqui vai um texto curto sobre você, escrito do jeito que você fala.</p>
-      <p>Quem é, de onde vem, o que gosta de fazer e por que faz. Os gêneros que você cobre, os veículos onde já escreveu e o tipo de pauta que você quer receber.</p>
-      <p>Se quiser, termine com algo leve: o último show que te tirou do sério, o disco que não sai da vitrola.</p>
-      <ul class="tags"><li>resenhas</li><li>coberturas</li><li>entrevistas</li></ul>
+      <p>oie! meu nome é letícia toledo.</p>
+      <p>sou estudante de jornalismo na faculdade cásper líbero, multi-instrumentista e apaixonada por música, cultura e entretenimento. moro em são paulo e escrevo sobre aquilo que desperta minha curiosidade e me faz querer entender o mundo um pouco melhor.</p>
+      <p>tenho um carinho especial pela cena musical independente, pelo rock alternativo e pela música brasileira. desenvolvo trabalhos autorais que transitam entre reportagens, entrevistas, críticas e ensaios culturais, explorando também cinema, televisão e as relações entre arte, política e sociedade.</p>
+      <p>me interessa contar histórias que vão além da obra em si: quem está por trás dela, em que contexto foi criada e o que ela tem a dizer sobre o nosso tempo. estou sempre aberta a receber pautas sobre novos artistas, lançamentos, projetos independentes e iniciativas culturais!</p>
+      <p class="desafio">meu site conta com várias referências aos meus artistas favoritos, será que você consegue identificar?</p>
+      <ul class="tags"><li>reportagens</li><li>entrevistas</li><li>críticas</li><li>ensaios</li><li>artigos</li></ul>
     </div>
   </div>
 </section>
 
 <!-- ================= CONTATO ================= -->
 <section id="contato" class="contato">
-  <div class="cartaz-topo" style="position:relative;z-index:2"><span>gato gateia ✶</span><span>contato</span></div>
+  <div class="cartaz-topo" style="position:relative;z-index:2"><span>gato gateia</span><span aria-hidden="true">✶</span><span>contato</span></div>
   <h2 class="titulo">vamos<br>conversar?</h2>
 
   <div class="contato-rodape">

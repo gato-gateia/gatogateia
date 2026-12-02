@@ -163,7 +163,7 @@
 
   /* ---------- sobre: cartaz branco ---------- */
   .branco{background:var(--papel);padding:clamp(16px,2.4vw,32px) clamp(16px,2.4vw,32px) 5rem}
-  .sobre-grade{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:3rem;align-items:start;margin-top:1.5rem}
+  .sobre-grade{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:3rem;align-items:start;margin-top:1.5rem}
   .folha-contato{background:#fff;padding:1rem;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.45rem;box-shadow:0 2px 8px rgba(0,0,0,.15);position:relative;transform:rotate(-1deg)}
   .folha-contato .foto{aspect-ratio:3/4}
   .folha-contato .foto:nth-child(3n){background:radial-gradient(rgba(0,0,0,.45) 30%,transparent 32%) 0 0/5px 5px,linear-gradient(200deg,#e8e8e8,#555)}
@@ -171,12 +171,12 @@
   .folha-contato .foto img{filter:grayscale(1) contrast(1.15)}
   .folha-contato .foto img.duro{filter:grayscale(1) contrast(1.9) brightness(1.05)}
   .folha-contato .foto img.negativo{filter:grayscale(1) invert(1) contrast(1.2)}
-  .folha-contato.colagem{display:block;padding:.9rem .9rem 2.4rem}
+  .folha-contato.colagem{display:block;max-width:420px;padding:.9rem .9rem 2.4rem}
   .folha-contato.colagem img{display:block;width:100%;height:auto;filter:none}
   .folha-contato .fita:nth-of-type(1){top:-14px;left:18px;transform:rotate(-8deg)}
   .folha-contato .fita:nth-of-type(2){top:-12px;right:18px;transform:rotate(6deg)}
   .texto{font-weight:500;font-size:1.15rem;line-height:1.45}
-  .texto p{margin-bottom:1.1rem;max-width:44ch}
+  .texto p{margin-bottom:1.1rem;max-width:56ch}
   .texto p:first-child{font-weight:800;font-size:1.45rem;line-height:1.15;letter-spacing:-.02em}
   .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.6rem;list-style:none;font-weight:800}
   .tags li{background:var(--preto);color:var(--papel);padding:.25em .65em}

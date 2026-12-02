@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>the strokes ✶ gato gateia</title>
+<meta name="description" content="as barrinhas coloridas do menu são uma referência a the strokes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%230c0c0c'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%23ff4d00'/%3E%3Ccircle cx='32' cy='32' r='2.5' fill='%23f6f4ef'/%3E%3C/svg%3E">
+<style>
+  :root{--papel:#f6f4ef;--preto:#0c0c0c;--laranja:#ff4d00}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{min-height:100vh;display:flex;flex-direction:column;background:var(--papel);color:var(--preto);font-family:'Inter Tight',Helvetica,Arial,sans-serif;font-weight:500;line-height:1.4}
+  a{color:inherit}
+  .corre{background:var(--preto);color:var(--papel);overflow:hidden;white-space:nowrap}
+  .corre div{display:inline-block;padding:.5rem 0;font-size:1.05rem;font-weight:800;animation:anda 30s linear infinite}
+  @keyframes anda{to{transform:translateX(-50%)}}
+  main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:center;max-width:1180px;width:100%;margin:0 auto;padding:clamp(2rem,5vw,4rem) clamp(16px,3vw,36px)}
+  .vitrola{position:relative;aspect-ratio:1;max-width:460px;width:100%;justify-self:center}
+  .disco{position:absolute;inset:0;border-radius:50%;background:repeating-radial-gradient(circle,#0c0c0c 0 3px,#222 3px 5px);box-shadow:0 0 0 3px #0c0c0c;display:grid;place-items:center;animation:gira 1.818s linear infinite}
+  .vitrola::before{content:"";position:absolute;inset:0;border-radius:50%;background:rgba(0,0,0,.16);transform:translate(8px,12px)}
+  .selo{width:36%;aspect-ratio:1;border-radius:50%;background:var(--laranja);display:grid;place-items:center;text-align:center;font-weight:800;font-size:clamp(.7rem,1.4vw,.95rem);line-height:1.05;color:var(--preto);position:relative}
+  .selo::after{content:"";position:absolute;width:9%;aspect-ratio:1;border-radius:50%;background:var(--papel);left:50%;top:50%;transform:translate(-50%,-50%)}
+  .selo span{transform:translateY(-70%)}
+  @keyframes gira{to{transform:rotate(360deg)}}
+  .etiqueta{position:absolute;right:-4%;bottom:6%;background:var(--laranja);font-weight:800;padding:.3em .6em;transform:rotate(-8deg);box-shadow:2px 3px 0 var(--preto);font-size:clamp(.85rem,1.4vw,1.05rem)}
+  h1{font-weight:800;letter-spacing:-.06em;line-height:.85;font-size:clamp(3.4rem,10vw,8rem)}
+  h1 span{color:var(--laranja)}
+  .texto p{font-size:clamp(1.05rem,1.6vw,1.25rem);max-width:40ch;margin-top:1.2rem}
+  .texto b{font-weight:800}
+  .player{margin-top:1.8rem;border-radius:12px;overflow:hidden;box-shadow:3px 5px 0 var(--preto);max-width:520px}
+  .player iframe{display:block;width:100%;height:352px;border:0}
+  .botoes{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+  .btn{display:inline-block;background:var(--preto);color:var(--papel);padding:.6em 1.1em;font-weight:800;text-decoration:none}
+  .btn.laranja{background:var(--laranja);color:var(--preto)}
+  .btn:focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
+  @media (prefers-reduced-motion:reduce){.disco,.corre div{animation:none}}
+  @media (max-width:820px){main{grid-template-columns:1fr}.vitrola{max-width:300px}}
+</style>
+</head>
+<body>
+<div class="corre" aria-hidden="true"><div>referência a the strokes ✶ referência a the strokes ✶ referência a the strokes ✶ referência a the strokes ✶ referência a the strokes ✶ referência a the strokes ✶ referência a the strokes ✶ referência a the strokes ✶ referência a the strokes ✶ referência a the strokes ✶ referência a the strokes ✶ referência a the strokes ✶ referência a the strokes ✶ referência a the strokes ✶ referência a the strokes ✶ referência a the strokes ✶ </div></div>
+<main>
+  <div class="vitrola" aria-hidden="true">
+    <div class="disco"><div class="selo"><span>gato<br>gateia</span></div></div>
+    <span class="etiqueta">the strokes ✶</span>
+  </div>
+  <div class="texto">
+    <h1>the<br><span>strokes</span></h1>
+    <p>achou! as barrinhas coloridas lá do menu, do ladinho do <b>gato gateia</b>, são uma referência a <b>the strokes</b> ✶</p>
+    <p>dá o play aí embaixo e escuta comigo</p>
+    <div class="player">
+      <iframe src="https://open.spotify.com/embed/artist/0epOFNiUfyON9EYx7Tpr6V?utm_source=generator&theme=0" title="the strokes no Spotify" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="botoes">
+      <a class="btn laranja" href="https://open.spotify.com/intl-pt/artist/0epOFNiUfyON9EYx7Tpr6V" target="_blank" rel="noopener">ouvir no spotify ↗</a>
+      <a class="btn" href="/">← bora voltar?</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>

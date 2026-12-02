@@ -12,13 +12,19 @@ else if(p==="textos")location.replace("/hidden-track/");})();
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;800&display=swap" rel="stylesheet">
 <style>
-  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f6f4ef;color:#0c0c0c;font-family:'Inter Tight',Helvetica,Arial,sans-serif;font-weight:500;text-align:center;padding:2rem;box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#f6f4ef;color:#0c0c0c;font-family:'Inter Tight',Helvetica,Arial,sans-serif;font-weight:500;text-align:center;padding:2rem;box-sizing:border-box}
+  main{flex:1;display:grid;place-content:center;justify-items:center;padding:2rem 0}
+  .corre{background:#0c0c0c;color:#f6f4ef;overflow:hidden;white-space:nowrap;margin:-2rem -2rem 0}
+  .corre div{display:inline-block;padding:.5rem 0;font-size:1.05rem;font-weight:800;animation:anda 30s linear infinite}
+  @keyframes anda{to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){.corre div{animation:none}}
   h1{font-weight:800;letter-spacing:-.06em;line-height:.85;font-size:clamp(3rem,12vw,8rem);margin:0 0 1rem}
   h1 span{color:#ff4d00}
   a{display:inline-block;margin-top:1.4rem;background:#0c0c0c;color:#f6f4ef;padding:.5em 1em;font-weight:800;text-decoration:none}
 </style>
 </head>
 <body>
+<div class="corre" aria-hidden="true"><div>gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ gato gateia ✶ </div></div>
 <main>
   <h1>faixa<br><span>arranhada</span></h1>
   <p>essa música não está no disco</p>

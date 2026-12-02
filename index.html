@@ -72,8 +72,12 @@
   .eq:hover i,.eq:focus-visible i{animation-duration:.3s}
   .eq{position:relative}
   .rpm{position:relative}
-  .eq::after,.rpm::after,.furo::after{content:attr(data-dica);position:absolute;left:50%;top:calc(100% + 10px);transform:translateX(-50%) rotate(-3deg);background:var(--laranja);color:var(--preto);font-size:.78rem;font-weight:800;white-space:nowrap;padding:.25em .55em;box-shadow:2px 3px 0 var(--preto);opacity:0;pointer-events:none;transition:opacity .15s}
-  .eq:hover::after,.eq:focus-visible::after,.eq.mostra::after,.rpm:hover::after,.rpm:focus-visible::after,.furo:hover::after,.furo:focus-visible::after{opacity:1}
+  .tango{position:relative;color:inherit;text-decoration:none;justify-self:start}
+  .tango:hover,.tango:focus-visible{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+  .eq::after,.rpm::after,.furo::after,.tango::after{content:attr(data-dica);position:absolute;left:50%;top:calc(100% + 10px);transform:translateX(-50%) rotate(-3deg);background:var(--laranja);color:var(--preto);font-size:.78rem;font-weight:800;white-space:nowrap;padding:.25em .55em;box-shadow:2px 3px 0 var(--preto);opacity:0;pointer-events:none;transition:opacity .15s}
+  .eq:hover::after,.eq:focus-visible::after,.eq.mostra::after,.rpm:hover::after,.rpm:focus-visible::after,.furo:hover::after,.furo:focus-visible::after,.tango:hover::after,.tango:focus-visible::after{opacity:1}
+  .tango::after{left:0;transform:rotate(-3deg);z-index:20;box-shadow:0 0 0 2px var(--preto),3px 4px 0 2px var(--preto)}
+  footer .tango::after{top:auto;bottom:calc(100% + 10px)}
   .rpm::after{left:0;transform:rotate(-3deg)}
   .rpm{text-decoration:none}
   .rpm:hover,.rpm:focus-visible{color:var(--laranja)}
@@ -271,7 +275,7 @@
 <!-- os cards vêm de materias.js -->
 <section id="side-a">
   <div class="laranja">
-    <div class="cartaz-topo"><span>gato gateia</span><span aria-hidden="true">✶</span><span>side A</span></div>
+    <div class="cartaz-topo"><a class="tango" href="/tangolo-mangos/" data-dica="referência a tangolo mangos ✶">gato gateia</a><span aria-hidden="true">✶</span><span>side A</span></div>
     <h2 class="titulo">trabalhos</h2>
 
     <div class="grade" id="grade-obras"></div>
@@ -286,7 +290,7 @@
 
 <!-- ================= SOBRE ================= -->
 <section id="side-b" class="branco">
-  <div class="cartaz-topo"><span>gato gateia</span><span aria-hidden="true">✶</span><span>side B</span></div>
+  <div class="cartaz-topo"><a class="tango" href="/tangolo-mangos/" data-dica="referência a tangolo mangos ✶">gato gateia</a><span aria-hidden="true">✶</span><span>side B</span></div>
   <h2 class="titulo">sobre</h2>
 
   <div class="sobre-grade">
@@ -307,7 +311,7 @@
 
 <!-- ================= CONTATO ================= -->
 <section id="bonus-track" class="contato">
-  <div class="cartaz-topo" style="position:relative;z-index:2"><span>gato gateia</span><span aria-hidden="true">✶</span><span>contato</span></div>
+  <div class="cartaz-topo" style="position:relative;z-index:2"><a class="tango" href="/tangolo-mangos/" data-dica="referência a tangolo mangos ✶">gato gateia</a><span aria-hidden="true">✶</span><span>contato</span></div>
   <h2 class="titulo">vamos<br>conversar?</h2>
 
   <div class="contato-rodape">
@@ -320,7 +324,7 @@
 </section>
 
 <footer>
-  <span>xerocado com amor ✶ gato gateia</span>
+  <span>xerocado com amor ✶ <a class="tango" href="/tangolo-mangos/" data-dica="referência a tangolo mangos ✶">gato gateia</a></span>
   <span>© 2026</span>
 </footer>
 

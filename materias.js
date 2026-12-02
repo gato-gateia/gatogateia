@@ -2,8 +2,7 @@
    Este é o ÚNICO arquivo que você precisa mexer para adicionar matérias.
    A página inicial e a página "todos os textos" leem tudo daqui.
 
-   Jeito fácil: abra gatogateia.com/nova.html, preencha o formulário
-   e copie o bloco pronto.
+   Jeito fácil: mande os dados e a foto pro Claude no chat, que ele sobe pra você.
 
    Para adicionar à mão: copie um bloco { ... }, cole logo abaixo da linha
    "window.MATERIAS = [", troque os dados e salve. Não esqueça da vírgula no fim.

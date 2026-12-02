@@ -336,5 +336,24 @@
     :`<span>${nb(t.curto||t.titulo)}</span>`).join(" ");
 }
 </script>
+<script>
+/* endereços limpos: gatogateia.com/side-a, /side-b, /bonus-track */
+(function(){
+  var lados=["play","side-a","side-b","bonus-track"];
+  function caminho(id){return id==="play"?"/":"/"+id}
+  function vai(id,suave){var e=document.getElementById(id);if(e)e.scrollIntoView({behavior:suave?"smooth":"auto"})}
+  var q=new URLSearchParams(location.search).get("ir");
+  var h=location.hash.slice(1);
+  var alvo=lados.indexOf(q)>-1?q:(lados.indexOf(h)>-1?h:null);
+  if(alvo){history.replaceState({id:alvo},"",caminho(alvo));addEventListener("load",function(){vai(alvo,false)})}
+  else if(/index\.html$/.test(location.pathname)||location.search){history.replaceState(null,"","/")}
+  document.addEventListener("click",function(ev){
+    var a=ev.target.closest&&ev.target.closest('a[href^="#"]');if(!a)return;
+    var id=a.getAttribute("href").slice(1);if(lados.indexOf(id)<0)return;
+    ev.preventDefault();vai(id,true);history.pushState({id:id},"",caminho(id));
+  });
+  addEventListener("popstate",function(){var p=location.pathname.slice(1)||"play";if(lados.indexOf(p)>-1)vai(p,true)});
+})();
+</script>
 </body>
 </html>

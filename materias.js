@@ -1,0 +1,26 @@
+/* ✶ MATÉRIAS DO SITE ✶
+   Este é o ÚNICO arquivo que você precisa mexer para adicionar matérias.
+   A página inicial e a página "todos os textos" leem tudo daqui.
+
+   Jeito fácil: abra gatogateia.com/nova.html, preencha o formulário
+   e copie o bloco pronto.
+
+   Para adicionar à mão: copie um bloco { ... }, cole logo abaixo da linha
+   "window.MATERIAS = [", troque os dados e salve. Não esqueça da vírgula no fim.
+
+   - A ordem aqui é a ordem da página inicial (o primeiro aparece primeiro).
+   - A página inicial mostra só as 9 primeiras; "todos os textos" mostra todas, em ordem alfabética.
+   - curto: o nome que aparece na lista preta de títulos.
+   - data: ano-mês, ex.: "2026-12".
+   - img: nome do arquivo da foto (a foto deve estar no site com esse nome).
+   - url vazio ("") = aparece como "link em breve".
+*/
+window.MATERIAS = [
+  {titulo:"“É impossível ignorar”: política e posicionamento na cena independente", curto:"é impossível ignorar", url:"https://rotaindie.com/e-impossivel-ignorar-politica-e-posicionamento-na-cena-independente/", veiculo:"Rota Indie", tipo:"entrevista", data:"2026-10", etiquetas:["música"], img:"https://rotaindie.com/wp-content/uploads/2026/10/Imagens-site-7.png", credito:"Reprodução/Letícia Amaro", alt:"Vitor Brauer, da Lupe de Lupe, cantando no palco", fina:"Em entrevista à Rota Indie SP, Vitor Brauer, da Lupe de Lupe, fala sobre política na música, os dilemas de se posicionar na cena independente e a responsabilidade dos artistas diante da realidade brasileira."},
+  {titulo:"The Strokes revisita o passado para questionar o presente em “Lonely in the Future”", curto:"lonely in the future", url:"https://rotaindie.com/the-strokes-revisita-o-passado-para-questionar-o-presente-em-lonely-in-the-future/", veiculo:"Rota Indie", tipo:"análise", data:"2026-11", etiquetas:["música"], img:"https://rotaindie.com/wp-content/uploads/2026/11/Imagens-site-1-1.png", credito:"Reprodução/YouTube", alt:"Cena do videoclipe de “Lonely in the Future”, do The Strokes", fina:"Com referências à Guerra Fria, à crítica musical e ao poder das plataformas digitais, a banda transforma seu novo videoclipe em uma reflexão sobre as contradições de um mundo que insiste em se repetir."},
+  {titulo:"finalmente sinto que pertenço ao tempo em que vivo", curto:"finalmente sinto que pertenço", url:"https://gatogateia.substack.com/p/finalmente-sinto-que-pertenco-ao", veiculo:"Substack", tipo:"ensaio", data:"2026-10", etiquetas:["música"], img:"cameron-winter.jpg", credito:"Photo: Lewis Evans", alt:"Cameron Winter ao piano no Carnegie Hall, visto de cima", fina:"ou talvez eu só precisasse que alguém me lembrasse de que ainda existe tanta coisa bonita por aí"},
+  {titulo:"From Madonna to Sabrina Carpenter: the women taking over the VMAs", curto:"from madonna to sabrina carpenter", url:"https://www.hercampus.com/school/casper-libero/from-madonna-to-sabrina-carpenter-the-women-taking-over-the-vmas/", veiculo:"Her Campus", tipo:"artigo", data:"2026-09", etiquetas:["música", "faculdade"], img:"vmas-sabrina-carpenter.jpg", credito:"CBS Entertainment", alt:"Sabrina Carpenter cantando no palco, cercada de dançarinos", fina:"How the reclamation of their own sexuality and the meeting of generations transformed the stage into a territory of power for women in music."},
+  {titulo:"From Twin Peaks to The Shards: Television Still Can’t Tell a Story Without Killing a Teenage Girl", curto:"from twin peaks to the shards", url:"https://www.hercampus.com/school/casper-libero/from-twin-peaks-to-the-shards-television-still-cant-tell-a-story-without-killing-a-teenage-girl/", veiculo:"Her Campus", tipo:"artigo", data:"2026-09", etiquetas:["faculdade"], img:"twin-peaks.jpg", credito:"ABC", alt:"Retrato de Laura Palmer, de Twin Peaks", fina:"What does the death of a girl allow a story to tell — and who, ultimately, is that story telling?"},
+  {titulo:"Política ou populismo: como é selecionado o filme brasileiro que irá concorrer ao Oscar?", curto:"política ou populismo", url:"https://agenzia.inf.br/politica-ou-populismo-como-e-selecionado-o-filme-brasileiro-que-ira-concorrer-ao-oscar/", veiculo:"Agenzia", tipo:"reportagem", data:"2026-11", etiquetas:["faculdade"], img:"oscar-cinema.jpg", credito:"Foto: Isabela Teixeira", alt:"Sala de cinema escura com o público diante da tela", fina:"Entenda os critérios de seleção brasileiros e internacionais e conheça as polêmicas envolvidas neste processo de escolha nos últimos anos"},
+  {titulo:"Em nome de quem? Como a Bancada Evangélica ameaça o futuro dos povos originários", curto:"em nome de quem?", url:"https://medium.com/@casperjos1a2026/em-nome-de-quem-como-a-bancada-evang%C3%A9lica-amea%C3%A7a-o-futuro-dos-povos-origin%C3%A1rios-4e2953763b99", veiculo:"Medium", tipo:"reportagem", data:"2026-11", etiquetas:["faculdade"], img:"bancada-evangelica.jpg", credito:"Foto: Hellen Loures/Cimi", alt:"Ato político indígena na Praça dos Três Poderes, com faixa “Marco Temporal Não”", fina:"Entre a atuação no Congresso Nacional e a presença de missões religiosas nos territórios indígenas, reportagem investiga como interesses políticos, econômicos e religiosos colocam em risco os direitos e a autonomia dos povos originários."},
+];

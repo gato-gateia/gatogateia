@@ -332,7 +332,7 @@
 <script>
 {
   /* monta os cards e a lista a partir de materias.js */
-  const M=(window.MATERIAS||[]).slice().sort((x,y)=>String(x.data||"").localeCompare(String(y.data||"")));
+  const M=(window.MATERIAS||[]).slice().sort((x,y)=>String(y.data||"").localeCompare(String(x.data||"")));
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const meses=["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
   const fmt=d=>{const [a,m]=String(d).split("-");return (meses[+m-1]||"")+" "+a};

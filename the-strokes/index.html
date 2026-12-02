@@ -38,6 +38,21 @@
   .btn:focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
   @media (prefers-reduced-motion:reduce){.disco,.corre div{animation:none}}
   @media (max-width:820px){main{grid-template-columns:1fr}.vitrola{max-width:300px}}
+  /* paleta the strokes */
+  :root{--amb:#f28c28;--teal:#0d2f33;--ciano:#86d4d6}
+  .corre{background:var(--teal);color:var(--ciano)}
+  .disco{background:repeating-radial-gradient(circle,#0d2f33 0 3px,#1b4a4e 3px 4px,#0d2f33 4px 6px);box-shadow:0 0 0 3px var(--teal)}
+  .disco::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 30deg,transparent 0 10%,rgba(134,212,214,.22) 14%,transparent 18% 58%,rgba(134,212,214,.16) 62%,transparent 66%)}
+  .vitrola::before{background:rgba(13,47,51,.22)}
+  .selo{background:radial-gradient(circle,transparent 0 33%,var(--ciano) 33% 35%,transparent 35% 62%,var(--teal) 62% 64%,transparent 64% 86%,var(--ciano) 86% 88%,transparent 88%),var(--amb);color:var(--teal);z-index:1}
+  .etiqueta{background:var(--amb);color:var(--teal);box-shadow:2px 3px 0 var(--teal)}
+  h1{color:var(--teal)}
+  h1 span{color:var(--amb)}
+  .texto b{color:var(--teal)}
+  .player{box-shadow:3px 5px 0 var(--teal)}
+  .btn{background:var(--teal);color:var(--ciano)}
+  .btn.laranja{background:var(--amb);color:var(--teal)}
+  .btn:focus-visible{outline-color:var(--ciano)}
 </style>
 </head>
 <body>
@@ -49,8 +64,9 @@
   </div>
   <div class="texto">
     <h1>the<br><span>strokes</span></h1>
-    <p>achou! as barrinhas coloridas lá do menu, do ladinho do <b>gato gateia</b>, são uma referência a <b>the strokes</b> ✶</p>
-    <p>dá o play aí embaixo e escuta comigo</p>
+    <p>existem bandas que a gente escuta e bandas que acabam fazendo parte da nossa personalidade. <b>the strokes</b>, pra mim, é a segunda opção.</p>
+    <p>entre tantos discos, textos e referências, não poderia deixar de reservar um pedacinho deste site para eles.</p>
+    <p>escuta comigo?</p>
     <div class="player">
       <iframe src="https://open.spotify.com/embed/artist/0epOFNiUfyON9EYx7Tpr6V?utm_source=generator&theme=0" title="the strokes no Spotify" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
     </div>

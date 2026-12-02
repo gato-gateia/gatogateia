@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>todos os textos ✶ gato gateia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%230c0c0c'/%3E%3Ccircle cx='32' cy='32' r='16' fill='%2317236b'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%2322cc33'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23e9b31f'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23e8521e'/%3E%3Ccircle cx='32' cy='32' r='4.5' fill='%23d81c18'/%3E%3Ccircle cx='32' cy='32' r='2' fill='%23f6f4ef'/%3E%3C/svg%3E">
+<style>
+  :root{--papel:#f6f4ef;--preto:#0c0c0c;--laranja:#ff4d00;--rosa:#f7c6f1}
+  *{box-sizing:border-box;margin:0;padding:0;min-width:0}
+  body{background:var(--preto);color:var(--papel);font-family:'Inter Tight',Helvetica,Arial,sans-serif;font-weight:700;font-size:17px;line-height:1.35;letter-spacing:-.01em}
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.18;mix-blend-mode:screen;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+  a{color:inherit;text-decoration:none}
+  ::selection{background:var(--laranja);color:var(--preto)}
+  .pad{padding:clamp(16px,2.4vw,32px)}
+  nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;border-bottom:2px solid var(--papel)}
+  nav a:hover{color:var(--laranja)}
+  .eq{display:inline-flex;align-items:flex-end;gap:2px;height:14px;margin-left:.5rem}
+  .eq i{width:4px;animation:pula .9s ease-in-out infinite alternate}
+  .eq i:nth-child(1){background:#d81c18}.eq i:nth-child(2){background:#e8521e;animation-delay:-.3s}
+  .eq i:nth-child(3){background:#e9b31f;animation-delay:-.6s}.eq i:nth-child(4){background:#22cc33;animation-delay:-.15s}
+  .eq i:nth-child(5){background:#3b4fd8;animation-delay:-.45s}
+  @keyframes pula{0%{height:3px}100%{height:14px}}
+  .topo{display:flex;justify-content:space-between;gap:1rem;font-size:1.05rem}
+  h1{font-weight:800;letter-spacing:-.06em;line-height:.85;font-size:clamp(3.6rem,12vw,11rem);margin:.35em 0 .15em -.04em}
+  h1 span{color:var(--laranja)}
+  .sub{font-size:1.05rem;max-width:40ch;opacity:.8}
+  .filtros{display:flex;flex-wrap:wrap;gap:.5rem;margin:2rem 0 0}
+  .filtros button{font:inherit;font-size:1rem;cursor:pointer;border:2px solid var(--papel);background:transparent;color:var(--papel);padding:.35em .9em;min-height:44px;text-transform:lowercase}
+  .filtros button[aria-pressed="true"]{background:var(--laranja);border-color:var(--laranja);color:var(--preto)}
+  .filtros button:focus-visible{outline:3px solid var(--rosa);outline-offset:2px}
+  .contagem{margin-top:1rem;font-size:.95rem;opacity:.7}
+  .letra{font-weight:800;font-size:clamp(2.4rem,6vw,4.4rem);letter-spacing:-.05em;color:var(--laranja);border-top:2px solid var(--papel);padding-top:.6rem;margin-top:2.4rem;line-height:1}
+  .texto{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3rem 2rem;padding:1.1rem 0;border-bottom:1px solid rgba(246,244,239,.25)}
+  .texto h2{font-weight:800;font-size:clamp(1.35rem,3vw,2.3rem);line-height:1.05;letter-spacing:-.035em;text-transform:lowercase}
+  .texto h2 a:hover{color:var(--laranja)}
+  .texto .data{font-size:.95rem;white-space:nowrap;text-align:right}
+  .texto .meta{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center;font-size:.9rem}
+  .texto .veiculo{opacity:.75}
+  .tag{display:inline-block;padding:.12em .55em;background:var(--papel);color:var(--preto);font-size:.82rem;transform:rotate(-1.5deg)}
+  .tag.musica{background:var(--laranja)}
+  .tag.faculdade{background:var(--rosa)}
+  .vazio{margin-top:2rem;font-size:1.2rem;opacity:.7}
+  footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;border-top:2px solid var(--papel);margin-top:4rem;font-size:.9rem}
+  @media (max-width:600px){.texto{grid-template-columns:1fr}.texto .data{text-align:left}}
+  @media (prefers-reduced-motion:reduce){.eq i{animation:none;height:10px}}
+</style>
+</head>
+<body>
+
+<nav class="pad">
+  <a href="index.html" style="display:flex;align-items:center;font-weight:800">gato gateia <i class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></i></a>
+  <a href="index.html">← volta pro site</a>
+</nav>
+
+<main class="pad">
+  <div class="topo"><span>gato gateia ✶</span><span>lado B · faixa escondida</span></div>
+  <h1>todos os<br>textos, <span>a–z</span></h1>
+  <p class="sub">Tudo o que já escrevi, em ordem alfabética. Filtre pelas etiquetas.</p>
+
+  <div class="filtros" id="filtros" role="group" aria-label="filtrar por etiqueta"></div>
+  <p class="contagem" id="contagem" aria-live="polite"></p>
+
+  <div id="lista"></div>
+</main>
+
+<footer class="pad">
+  <span>xerocado com amor ✶ gato gateia</span>
+  <span>© 2026</span>
+</footer>
+
+<script>
+{
+  /* ✶ PARA ADICIONAR UM TEXTO: copie uma linha e troque os dados.
+     etiquetas: use quantas quiser, ex.: ["música","faculdade"] */
+  const textos = [
+    {titulo:"“É impossível ignorar”: política e posicionamento na cena independente", url:"https://rotaindie.com/e-impossivel-ignorar-politica-e-posicionamento-na-cena-independente/", veiculo:"Rota Indie", tipo:"entrevista", data:"2026-10", etiquetas:["música"]},
+    {titulo:"The Strokes revisita o passado para questionar o presente em “Lonely in the Future”", url:"https://rotaindie.com/the-strokes-revisita-o-passado-para-questionar-o-presente-em-lonely-in-the-future/", veiculo:"Rota Indie", tipo:"análise", data:"2026-11", etiquetas:["música"]},
+    {titulo:"finalmente sinto que pertenço ao tempo em que vivo", url:"https://gatogateia.substack.com/p/finalmente-sinto-que-pertenco-ao", veiculo:"Substack", tipo:"ensaio", data:"2026-10", etiquetas:["música"]},
+    {titulo:"From Madonna to Sabrina Carpenter: the women taking over the VMAs", url:"https://www.hercampus.com/school/casper-libero/from-madonna-to-sabrina-carpenter-the-women-taking-over-the-vmas/", veiculo:"Her Campus", tipo:"artigo", data:"2026-09", etiquetas:["música","faculdade"]},
+    {titulo:"From Twin Peaks to The Shards: Television Still Can’t Tell a Story Without Killing a Teenage Girl", url:"https://www.hercampus.com/school/casper-libero/from-twin-peaks-to-the-shards-television-still-cant-tell-a-story-without-killing-a-teenage-girl/", veiculo:"Her Campus", tipo:"artigo", data:"2026-09", etiquetas:["faculdade"]}
+  ];
+
+  const meses=["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+  const fmt=d=>{const [a,m]=d.split("-");return meses[+m-1]+" "+a};
+  const chave=t=>t.replace(/^[^\p{L}\p{N}]+/u,"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+  const classe=e=>e.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/\s+/g,"-");
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+  textos.sort((a,b)=>chave(a.titulo).localeCompare(chave(b.titulo),"pt"));
+  const todas=[...new Set(textos.flatMap(t=>t.etiquetas))].sort((a,b)=>a.localeCompare(b,"pt"));
+
+  const filtros=document.getElementById("filtros");
+  const lista=document.getElementById("lista");
+  const contagem=document.getElementById("contagem");
+  let ativa="todos";
+
+  filtros.innerHTML=["todos",...todas].map(e=>`<button type="button" data-e="${esc(e)}" aria-pressed="${e==="todos"}">${esc(e)}</button>`).join("");
+
+  function desenha(){
+    const vis=ativa==="todos"?textos:textos.filter(t=>t.etiquetas.includes(ativa));
+    contagem.textContent=vis.length+(vis.length===1?" texto":" textos");
+    if(!vis.length){lista.innerHTML='<p class="vazio">nada por aqui ainda.</p>';return}
+    let letra="",html="";
+    for(const t of vis){
+      const l=chave(t.titulo).charAt(0).toUpperCase();
+      if(l!==letra){letra=l;html+=`<p class="letra" aria-hidden="true">${esc(l)}</p>`}
+      html+=`<article class="texto">
+        <h2><a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.titulo)}</a></h2>
+        <span class="data">${esc(fmt(t.data))}</span>
+        <div class="meta"><span class="veiculo">${esc(t.tipo)} · ${esc(t.veiculo)}</span>${t.etiquetas.map(e=>`<span class="tag ${classe(e)}">${esc(e)}</span>`).join("")}</div>
+      </article>`;
+    }
+    lista.innerHTML=html;
+  }
+
+  filtros.addEventListener("click",ev=>{
+    const b=ev.target.closest("button");if(!b)return;
+    ativa=b.dataset.e;
+    filtros.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
+    desenha();
+  });
+  desenha();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gato gateia ✶ portfólio</title>
+<meta name="description" content="gato gateia — coberturas, resenhas & reportagens.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+  /*
+    VOICE: cartaz de festa suíço, mas xerocado e colado com fita na parede
+    IDEA: cada seção é um cartaz: branco com disco, laranja com line-up, rosa
+    PICTURE: "gato" e "gateia" gigantes vazando da folha, disco preto no meio
+    COLOUR/TYPE: branco, preto, laranja, rosa claro; grotesca em caixa baixa
+    LAYOUT: cantos com texto miúdo, palavra gigante, fita e granulado de xerox
+  */
+  :root{
+    --papel:#f6f4ef;
+    --preto:#0c0c0c;
+    --laranja:#ff4d00;
+    --rosa:#f7c6f1;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;min-width:0}
+  html{scroll-behavior:smooth;scroll-padding-top:60px;overflow-x:hidden}
+  body{
+    background:var(--papel);color:var(--preto);
+    font-family:'Inter Tight',Helvetica,Arial,sans-serif;font-weight:700;
+    font-size:17px;line-height:1.35;letter-spacing:-.01em;overflow-x:clip;
+  }
+  body::after{ /* granulado de xerox */
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.3;mix-blend-mode:multiply;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .6 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+  a{color:inherit;text-decoration:none}
+  ::selection{background:var(--laranja);color:var(--preto)}
+
+  /* peças de fanzine */
+  .fita{ /* fita crepe */
+    position:absolute;width:110px;height:28px;background:rgba(236,224,190,.85);z-index:4;
+    box-shadow:0 1px 2px rgba(0,0,0,.15);
+    clip-path:polygon(3% 0,97% 4%,100% 50%,96% 100%,2% 96%,0 50%);
+  }
+  .maquina{font-family:'Special Elite',ui-monospace,monospace;font-weight:400;letter-spacing:0}
+  .recorte{display:inline-block;background:#fff;padding:.1em .4em;box-shadow:1px 2px 3px rgba(0,0,0,.3)}
+
+  /* ---------- navegação ---------- */
+  nav{
+    position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;
+    padding:.75rem clamp(16px,2.4vw,32px);background:var(--papel);border-bottom:2px solid var(--preto);font-size:1rem;
+  }
+  .logo{display:flex;align-items:center;gap:.5rem;font-weight:800}
+  nav ul{list-style:none;display:flex;gap:1.4rem}
+  nav ul a{position:relative}
+  nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;background:var(--laranja);transform:scaleX(0);transform-origin:left;transition:transform .2s}
+  nav ul a:hover::after{transform:scaleX(1)}
+  .eq{display:inline-flex;align-items:flex-end;gap:2px;height:14px}
+  .eq i{width:4px;animation:pula .9s ease-in-out infinite alternate}
+  .eq i:nth-child(1){background:#d81c18}
+  .eq i:nth-child(2){animation-delay:-.3s;background:#e8521e}
+  .eq i:nth-child(3){animation-delay:-.6s;background:#e9b31f}
+  .eq i:nth-child(4){animation-delay:-.15s;background:#22cc33}
+  .eq i:nth-child(5){animation-delay:-.45s;background:#17236b}
+  @keyframes pula{0%{height:3px}100%{height:14px}}
+
+  /* ---------- capa ---------- */
+  .capa{
+    position:relative;overflow:hidden;background:#fff;
+    min-height:calc(100vh - 50px);padding:clamp(16px,2.4vw,32px);
+    display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr auto;
+  }
+  .faixas{font-size:.85rem;line-height:1.25;z-index:3;position:relative}
+  .faixas table{border-collapse:collapse}
+  .faixas td{padding:0 2.2rem 0 0;white-space:nowrap}
+  .faixas p{margin-top:.9rem;max-width:22ch}
+  .palavra{
+    font-weight:800;letter-spacing:-.065em;line-height:.78;font-size:clamp(7rem,25vw,24rem);
+    position:relative;z-index:3;white-space:nowrap;
+  }
+  .gato{grid-column:2;grid-row:1;justify-self:end;margin-right:-.1em;margin-top:-.04em}
+  .gateia{grid-column:1 / 3;grid-row:3;margin-left:-.06em;margin-top:.15em;padding-bottom:.2em}
+  .meio{grid-column:1 / 3;grid-row:2;position:relative;display:grid;place-items:center;min-height:min(46vw,460px)}
+  .disco{
+    width:min(40vw,420px);aspect-ratio:1;border-radius:50%;position:relative;z-index:2;
+    background:radial-gradient(circle,#fff 0 3.2%,transparent 3.6%),
+      repeating-radial-gradient(circle,#0c0c0c 0 3px,#151515 3px 4.5px);
+    animation:gira 8s linear infinite;
+  }
+  .disco::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 20deg,transparent 0 12%,rgba(255,255,255,.07) 15%,transparent 19% 62%,rgba(255,255,255,.05) 65%,transparent 69%)}
+  @keyframes gira{to{transform:rotate(360deg)}}
+  .folha-rosa{ /* papel rosa colado */
+    position:absolute;z-index:1;width:min(48vw,520px);height:min(24vw,250px);background:var(--rosa);
+    transform:rotate(-34deg);left:8%;top:6%;
+  }
+  .folha-rosa .fita:nth-of-type(1){top:-12px;left:20px;transform:rotate(30deg)}
+  .folha-rosa .fita:nth-of-type(2){bottom:-12px;right:24px;transform:rotate(25deg)}
+  .info{ /* canto de cartaz */
+    position:absolute;z-index:3;right:clamp(16px,2.4vw,32px);bottom:clamp(16px,2.4vw,32px);
+    text-align:right;font-size:clamp(1rem,1.6vw,1.3rem);line-height:1.15;
+  }
+  .carimbo{ /* selo xerocado */
+    position:absolute;z-index:4;left:56%;top:58%;transform:rotate(-8deg);
+    font-weight:800;font-size:clamp(.85rem,1.3vw,1.05rem);text-transform:lowercase;
+    background:var(--laranja);color:var(--preto);padding:.3em .6em;box-shadow:2px 3px 0 var(--preto);
+  }
+
+  /* ---------- faixa corrida ---------- */
+  .corre{background:var(--preto);color:var(--papel);overflow:hidden;white-space:nowrap;border-block:2px solid var(--preto)}
+  .corre div{display:inline-block;padding:.5rem 0;font-size:1.05rem;animation:anda 30s linear infinite}
+  @keyframes anda{to{transform:translateX(-50%)}}
+
+  /* ---------- cabeçalho de seção estilo cartaz ---------- */
+  .cartaz-topo{display:flex;justify-content:space-between;gap:1rem;font-size:1.05rem}
+  .titulo{font-weight:800;letter-spacing:-.06em;line-height:.85;font-size:clamp(4.2rem,15vw,13rem);margin:.4em 0 .2em -.05em}
+
+  /* ---------- trabalhos: cartaz laranja ---------- */
+  .laranja{background:var(--laranja);padding:clamp(16px,2.4vw,32px) clamp(16px,2.4vw,32px) 5rem;position:relative;overflow:hidden}
+  .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:3rem 2.2rem;margin-top:2rem}
+  .obra{position:relative;background:#fff;padding:.8rem .8rem 1.1rem;box-shadow:2px 5px 0 var(--preto);transition:transform .2s}
+  .obra:nth-child(3n+1){transform:rotate(-1.4deg)}
+  .obra:nth-child(3n+2){transform:rotate(1deg) translateY(.8rem)}
+  .obra:nth-child(3n){transform:rotate(-.4deg)}
+  .obra:hover{transform:rotate(0) translateY(-5px)}
+  .obra .fita{top:-14px;left:50%;margin-left:-55px;transform:rotate(-3deg)}
+  .foto{ /* foto P&B xerocada */
+    aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden;
+    background:radial-gradient(rgba(0,0,0,.4) 30%,transparent 32%) 0 0/5px 5px,linear-gradient(160deg,#dcdcdc,#6f6f6f);
+  }
+  .foto{position:relative}
+  .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.3)}
+  .link-obra::after{content:"";position:absolute;inset:0;z-index:5}
+  .link-obra:hover{text-decoration:underline;text-decoration-color:var(--laranja);text-decoration-thickness:3px}
+  .credito{position:absolute;right:6px;bottom:5px;z-index:2;font-size:.62rem;font-weight:500;color:#fff;background:rgba(0,0,0,.55);padding:.1em .4em;line-height:1.2}
+  .ler{display:inline-block;margin-top:.6rem;font-size:.85rem;background:var(--preto);color:var(--papel);padding:.15em .55em}
+  .foto span{background:#fff;padding:.05em .4em;font-size:.85rem}
+  .obra h3{font-weight:800;font-size:1.35rem;line-height:1.05;letter-spacing:-.03em;margin-top:.8rem;text-transform:lowercase}
+  .meta{display:flex;justify-content:space-between;font-size:.8rem;margin-top:.35rem;color:var(--laranja)}
+  .obra p{font-weight:500;font-size:.95rem;margin-top:.45rem}
+
+  /* line-up preto */
+  .lineup{background:var(--preto);color:var(--papel);padding:clamp(20px,2.6vw,34px) clamp(16px,2.4vw,32px)}
+  .lineup .linha a{display:inline-block;white-space:nowrap;margin-right:.35em}
+  .lineup .linha{text-align:justify;text-align-last:left;font-weight:800;font-size:clamp(1.4rem,3.4vw,2.9rem);line-height:1.08;letter-spacing:-.03em}
+  .lineup .linha a:hover{color:var(--rosa)}
+  .lineup .rodape{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem 2rem;margin-top:1.4rem;color:var(--laranja);font-size:1rem}
+
+  /* ---------- sobre: cartaz branco ---------- */
+  .branco{background:var(--papel);padding:clamp(16px,2.4vw,32px) clamp(16px,2.4vw,32px) 5rem}
+  .sobre-grade{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:3rem;align-items:start;margin-top:1.5rem}
+  .folha-contato{background:#fff;padding:1rem;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.45rem;box-shadow:0 2px 8px rgba(0,0,0,.15);position:relative;transform:rotate(-1deg)}
+  .folha-contato .foto{aspect-ratio:3/4}
+  .folha-contato .foto:nth-child(3n){background:radial-gradient(rgba(0,0,0,.45) 30%,transparent 32%) 0 0/5px 5px,linear-gradient(200deg,#e8e8e8,#555)}
+  .folha-contato .foto:nth-child(4n+1){background:radial-gradient(rgba(0,0,0,.35) 30%,transparent 32%) 0 0/5px 5px,linear-gradient(120deg,#c8c8c8,#888)}
+  .folha-contato .fita:nth-of-type(1){top:-14px;left:18px;transform:rotate(-8deg)}
+  .folha-contato .fita:nth-of-type(2){top:-12px;right:18px;transform:rotate(6deg)}
+  .texto{font-weight:500;font-size:1.15rem;line-height:1.45}
+  .texto p{margin-bottom:1.1rem;max-width:44ch}
+  .texto p:first-child{font-weight:800;font-size:1.45rem;line-height:1.15;letter-spacing:-.02em}
+  .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.6rem;list-style:none;font-weight:800}
+  .tags li{background:var(--preto);color:var(--papel);padding:.25em .65em}
+  .tags li:nth-child(2){background:var(--laranja);color:var(--preto);transform:rotate(-2deg)}
+  .tags li:nth-child(3){background:var(--rosa);color:var(--preto);transform:rotate(1.5deg)}
+
+  /* ---------- contato: cartaz rosa ---------- */
+  .contato{background:#fff;padding:clamp(16px,2.4vw,32px) clamp(16px,2.4vw,32px) 3rem;position:relative;overflow:hidden;min-height:80vh;display:flex;flex-direction:column}
+  .contato .folha-rosa{left:auto;right:-6%;top:22%;width:min(70vw,760px);height:min(34vw,360px)}
+  .contato .titulo{position:relative;z-index:2;margin-bottom:auto}
+  .contato-rodape{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:2rem;margin-top:4rem}
+  .contatos{list-style:none;font-weight:800;font-size:clamp(1.5rem,3.6vw,2.8rem);line-height:1.08;letter-spacing:-.03em}
+  .contatos small{display:block;font-size:.95rem;font-weight:700;letter-spacing:0;margin-top:.9rem}
+  .contatos a:hover{color:var(--laranja)}
+  .contato-rodape .canto{text-align:right;font-size:1.05rem;line-height:1.2}
+
+  footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;padding:1rem clamp(16px,2.4vw,32px);background:var(--preto);color:var(--papel);font-size:.9rem}
+
+  @media (max-width:760px){
+    .capa{grid-template-columns:1fr;min-height:auto}
+    .faixas{grid-column:1;grid-row:1;margin-bottom:1.5rem}
+    .gato{grid-column:1;grid-row:2}
+    .meio{grid-column:1;grid-row:3;min-height:68vw}
+    .gateia{grid-column:1;grid-row:4}
+    .palavra{font-size:31vw}
+    .disco{width:58vw}
+    .folha-rosa{width:72vw;height:34vw}
+    .info{position:static;grid-row:5;text-align:left;margin-top:2.6rem}
+    .carimbo{left:auto;right:4%;top:auto;bottom:34%}
+    .sobre-grade{grid-template-columns:1fr}
+    .folha-contato{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .lineup .linha{text-align:left;text-align-last:left}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .disco,.corre div,.eq i{animation:none}
+    .eq i{height:10px}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="#capa">gato gateia <i class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></i></a>
+  <ul>
+    <li><a href="#trabalhos">trabalhos</a></li>
+    <li><a href="#sobre">sobre</a></li>
+    <li><a href="#contato">contato</a></li>
+  </ul>
+</nav>
+
+<!-- ================= CAPA ================= -->
+<header class="capa" id="capa">
+  <div class="faixas">
+    <p style="margin-top:0">lado A · 33 rpm</p>
+  </div>
+
+  <div class="palavra gato" aria-hidden="true">gato</div>
+
+  <div class="meio">
+    <div class="disco" aria-hidden="true"></div>
+    <span class="carimbo">muito, mas muito barulho</span>
+  </div>
+
+  <h1 class="palavra gateia" aria-label="gato gateia">gateia</h1>
+
+</header>
+
+<div class="corre" aria-hidden="true">
+  <div>resenhas ✶ coberturas ✶ reportagens ✶ muito barulho ✶ lado A ✶ resenhas ✶ coberturas ✶ reportagens ✶ muito barulho ✶ lado A ✶ resenhas ✶ coberturas ✶ reportagens ✶ muito barulho ✶ lado A ✶ resenhas ✶ coberturas ✶ reportagens ✶ muito barulho ✶ lado A ✶&nbsp;</div>
+</div>
+
+<!-- ================= TRABALHOS ================= -->
+<!-- TROQUE: para colocar uma imagem, substitua o <span> dentro de .foto por
+     <img src="imagens/arquivo.jpg" alt="descrição"> -->
+<section id="trabalhos">
+  <div class="laranja">
+    <div class="cartaz-topo"><span>gato gateia ✶</span><span>lado A</span></div>
+    <h2 class="titulo">trabalhos</h2>
+
+    <div class="grade">
+      <article class="obra">
+        <span class="fita"></span>
+        <div class="foto"><img src="https://rotaindie.com/wp-content/uploads/2026/10/Imagens-site-7.png" alt="Vitor Brauer, da Lupe de Lupe, cantando no palco" loading="lazy"><small class="credito">Reprodução/Letícia Amaro</small></div>
+        <h3><a class="link-obra" href="https://rotaindie.com/e-impossivel-ignorar-politica-e-posicionamento-na-cena-independente/" target="_blank" rel="noopener">“é impossível ignorar”: política e posicionamento na cena independente</a></h3>
+        <div class="meta"><span>entrevista · rota indie</span><span>out 2026</span></div>
+        <p>Em entrevista à Rota Indie SP, Vitor Brauer, da Lupe de Lupe, fala sobre política na música, os dilemas de se posicionar na cena independente e a responsabilidade dos artistas diante da realidade brasileira.</p>
+        <span class="ler">ler ↗</span>
+      </article>
+      <article class="obra">
+        <span class="fita"></span>
+        <div class="foto"><img src="https://rotaindie.com/wp-content/uploads/2026/11/Imagens-site-1-1.png" alt="Cena do videoclipe de “Lonely in the Future”, do The Strokes" loading="lazy"><small class="credito">Reprodução/YouTube</small></div>
+        <h3><a class="link-obra" href="https://rotaindie.com/the-strokes-revisita-o-passado-para-questionar-o-presente-em-lonely-in-the-future/" target="_blank" rel="noopener">the strokes revisita o passado para questionar o presente em “lonely in the future”</a></h3>
+        <div class="meta"><span>análise · rota indie</span><span>nov 2026</span></div>
+        <p>Com referências à Guerra Fria, à crítica musical e ao poder das plataformas digitais, a banda transforma seu novo videoclipe em uma reflexão sobre as contradições de um mundo que insiste em se repetir.</p>
+        <span class="ler">ler ↗</span>
+      </article>
+      <article class="obra">
+        <span class="fita"></span>
+        <div class="foto"><span>imagem 03</span></div>
+        <h3>entrevista com a banda</h3>
+        <div class="meta"><span>entrevista</span><span>2025</span></div>
+        <p>Conversa sobre o disco novo, a turnê e o que vem por aí.</p>
+      </article>
+      <article class="obra">
+        <span class="fita"></span>
+        <div class="foto"><span>imagem 04</span></div>
+        <h3>show: noite no bar tal</h3>
+        <div class="meta"><span>cobertura</span><span>2025</span></div>
+        <p>Casa lotada, som estourado, setlist comentado.</p>
+      </article>
+      <article class="obra">
+        <span class="fita"></span>
+        <div class="foto"><span>imagem 05</span></div>
+        <h3>lista: discos do ano</h3>
+        <div class="meta"><span>lista</span><span>2024</span></div>
+        <p>Os álbuns que mais tocaram por aqui, do mais calmo ao mais alto.</p>
+      </article>
+      <article class="obra">
+        <span class="fita"></span>
+        <div class="foto"><span>imagem 06</span></div>
+        <h3>fanzine nº 00</h3>
+        <div class="meta"><span>zine</span><span>2024</span></div>
+        <p>A edição que começou tudo: xerox, cola e opinião.</p>
+      </article>
+    </div>
+  </div>
+
+  <!-- line-up: índice de todos os textos -->
+  <div class="lineup">
+    <p class="linha"><a href="https://rotaindie.com/e-impossivel-ignorar-politica-e-posicionamento-na-cena-independente/" target="_blank" rel="noopener">é&nbsp;impossível&nbsp;ignorar</a> <a href="https://rotaindie.com/the-strokes-revisita-o-passado-para-questionar-o-presente-em-lonely-in-the-future/" target="_blank" rel="noopener">lonely&nbsp;in&nbsp;the&nbsp;future</a> <a href="#">entrevista&nbsp;com&nbsp;a&nbsp;banda</a> <a href="#">show:&nbsp;noite&nbsp;no&nbsp;bar&nbsp;tal</a> <a href="#">lista:&nbsp;discos&nbsp;do&nbsp;ano</a> <a href="#">fanzine&nbsp;nº&nbsp;00</a></p>
+    <div class="rodape"><span>2026 / 33 rpm</span><span>todos os textos, de a a z</span></div>
+  </div>
+</section>
+
+<!-- ================= SOBRE ================= -->
+<section id="sobre" class="branco">
+  <div class="cartaz-topo"><span>gato gateia ✶</span><span>lado B</span></div>
+  <h2 class="titulo">sobre</h2>
+
+  <div class="sobre-grade">
+    <!-- TROQUE: cada .foto pode virar <div class="foto"><img src="imagens/eu-01.jpg" alt="..."></div> -->
+    <div class="folha-contato" aria-label="fotos">
+      <span class="fita"></span><span class="fita"></span>
+      <div class="foto"></div><div class="foto"></div><div class="foto"></div><div class="foto"></div><div class="foto"></div>
+      <div class="foto"></div><div class="foto"></div><div class="foto"><span>sua foto</span></div><div class="foto"></div><div class="foto"></div>
+      <div class="foto"></div><div class="foto"></div><div class="foto"></div><div class="foto"></div><div class="foto"></div>
+      <div class="foto"></div><div class="foto"></div><div class="foto"></div><div class="foto"></div><div class="foto"></div>
+    </div>
+
+    <div class="texto">
+      <p>Oi! Aqui vai um texto curto sobre você, escrito do jeito que você fala.</p>
+      <p>Quem é, de onde vem, o que gosta de fazer e por que faz. Os gêneros que você cobre, os veículos onde já escreveu e o tipo de pauta que você quer receber.</p>
+      <p>Se quiser, termine com algo leve: o último show que te tirou do sério, o disco que não sai da vitrola.</p>
+      <ul class="tags"><li>resenhas</li><li>coberturas</li><li>entrevistas</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTATO ================= -->
+<section id="contato" class="contato">
+  <div class="cartaz-topo" style="position:relative;z-index:2"><span>gato gateia ✶</span><span>contato</span></div>
+  <h2 class="titulo">vamos<br>conversar?</h2>
+
+  <div class="contato-rodape">
+    <!-- TROQUE: seus contatos -->
+    <ul class="contatos">
+      <li><small>e-mail</small><a href="mailto:falacomaleticia@gmail.com">falacomaleticia@gmail.com</a></li>
+      <li><small>instagram</small><a href="https://instagram.com/letoledo" target="_blank" rel="noopener">@letoledo</a></li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <span>xerocado com amor ✶ gato gateia</span>
+  <span>© 2026</span>
+</footer>
+
+</body>
+</html>

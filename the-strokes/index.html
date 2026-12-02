@@ -38,30 +38,10 @@
   .btn:focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
   @media (prefers-reduced-motion:reduce){.disco,.corre div{animation:none}}
   @media (max-width:820px){main{grid-template-columns:1fr}.vitrola{max-width:300px}}
-  /* paleta the strokes */
-  :root{--amb:#f28c28;--teal:#0d2f33;--ciano:#86d4d6}
-  .corre{background:var(--teal);color:var(--ciano)}
-  .disco{background:repeating-radial-gradient(circle,#0d2f33 0 3px,#1b4a4e 3px 4px,#0d2f33 4px 6px);box-shadow:0 0 0 3px var(--teal)}
-  .disco::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 30deg,transparent 0 10%,rgba(134,212,214,.22) 14%,transparent 18% 58%,rgba(134,212,214,.16) 62%,transparent 66%)}
-  .vitrola::before{background:rgba(13,47,51,.22)}
-  .selo{background:radial-gradient(circle,transparent 0 33%,var(--ciano) 33% 35%,transparent 35% 62%,var(--teal) 62% 64%,transparent 64% 86%,var(--ciano) 86% 88%,transparent 88%),var(--amb);color:var(--teal);z-index:1}
-  .etiqueta{background:var(--amb);color:var(--teal);box-shadow:2px 3px 0 var(--teal)}
-  h1{color:var(--teal)}
-  h1 span{color:var(--amb)}
-  .texto b{color:var(--teal)}
-  .player{box-shadow:3px 5px 0 var(--teal)}
-  .btn{background:var(--teal);color:var(--ciano)}
-  .btn.laranja{background:var(--amb);color:var(--teal)}
-  .btn:focus-visible{outline-color:var(--ciano)}
-  /* página no tom da referência */
-  body{background:var(--amb);color:var(--teal)}
-  h1 span{color:var(--ciano);text-shadow:4px 4px 0 var(--teal)}
-  .texto b{color:var(--teal)}
-  .vitrola::before{background:rgba(13,47,51,.35)}
-  .selo{background:radial-gradient(circle,transparent 0 33%,var(--ciano) 33% 35%,transparent 35% 62%,var(--teal) 62% 64%,transparent 64% 86%,var(--ciano) 86% 88%,transparent 88%),#ff9d3d}
-  .etiqueta{background:var(--teal);color:var(--ciano);box-shadow:2px 3px 0 rgba(13,47,51,.4)}
-  .btn.laranja{background:var(--ciano);color:var(--teal)}
-  .player{box-shadow:4px 6px 0 var(--teal)}
+  /* vinil nas cores da referência */
+  .disco{background:repeating-radial-gradient(circle,#0d2f33 0 3px,#1b4a4e 3px 4px,#0d2f33 4px 6px);box-shadow:0 0 0 3px #0d2f33}
+  .disco::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 30deg,transparent 0 10%,rgba(134,212,214,.25) 14%,transparent 18% 58%,rgba(134,212,214,.18) 62%,transparent 66%)}
+  .selo{background:radial-gradient(circle,transparent 0 33%,#86d4d6 33% 35%,transparent 35% 62%,#0d2f33 62% 64%,transparent 64% 86%,#86d4d6 86% 88%,transparent 88%),#f28c28;z-index:1}
 </style>
 </head>
 <body>

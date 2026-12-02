@@ -71,6 +71,11 @@
   footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;border-top:2px solid var(--papel);margin-top:5rem;font-size:.9rem}
   @media (max-width:600px){.grupo .rotulo{width:100%}}
   @media (prefers-reduced-motion:reduce){.eq i{animation:none;height:10px}.obra{transition:none}}
+  .tango{position:relative;color:inherit;text-decoration:none;justify-self:start}
+  .tango:hover,.tango:focus-visible{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+  .tango::after{content:attr(data-dica);position:absolute;left:0;top:calc(100% + 10px);transform:rotate(-3deg);background:var(--laranja);color:var(--preto);font-size:.78rem;font-weight:800;white-space:nowrap;padding:.25em .55em;box-shadow:0 0 0 2px var(--preto),3px 4px 0 2px var(--preto);opacity:0;pointer-events:none;transition:opacity .15s;z-index:20}
+  .tango:hover::after,.tango:focus-visible::after{opacity:1}
+  footer .tango::after{top:auto;bottom:calc(100% + 10px)}
 </style>
 </head>
 <body>
@@ -81,7 +86,7 @@
 </nav>
 
 <main class="pad">
-  <div class="topo"><span>gato gateia</span><span aria-hidden="true">✶</span><span>side B · hidden track</span></div>
+  <div class="topo"><a class="tango" href="/tangolo-mangos/" data-dica="referência a tangolo mangos ✶">gato gateia</a><span aria-hidden="true">✶</span><span>side B · hidden track</span></div>
   <h1>todos os<br>textos, <span>a–z</span></h1>
   <p class="sub">tudo o que já escrevi, em ordem alfabética</p>
 
@@ -95,7 +100,7 @@
 </main>
 
 <footer class="pad">
-  <span>xerocado com amor ✶ gato gateia</span>
+  <span>xerocado com amor ✶ <a class="tango" href="/tangolo-mangos/" data-dica="referência a tangolo mangos ✶">gato gateia</a></span>
   <span>© 2026</span>
 </footer>
 
